@@ -1,0 +1,5 @@
+MIT License - see repository root LICENSE file for complete terms.
+
+Portions Copyright (c) 2026 Phillip Pauli (eCom OS).
+The original copyright notice is retained in the root LICENSE file.
+https://github.com/hawk4747/claude-seo
